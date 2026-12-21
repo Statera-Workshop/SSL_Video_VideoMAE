@@ -1,0 +1,17 @@
+{
+ "name": "ssl_videomae",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe below random-init error",
+ "metric": "clip-probe test MSE (speed, yaw rate; std units)",
+ "value": 0.5723,
+ "chance": 0.6285,
+ "first10_loss": 0.97528,
+ "last10_loss": 0.83632,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 15:42",
+ "notes": "VideoMAE (Tong et al. 2022): tube masking 90 %, encoder on visible tokens, decoder (dim 128, 2 blocks) reconstructs normalised tubelet pixels; pre-training 4000 steps x 32 clips; probe 1333 train / 640 test clips; seed 777"
+}
